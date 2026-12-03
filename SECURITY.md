@@ -8,6 +8,9 @@ organization. A repository with its own `SECURITY.md` uses that file instead.
 Please report suspected vulnerabilities **privately**. Do not open a public issue,
 discussion or pull request.
 
+Please do not disclose vulnerability details publicly, on or off GitHub, before
+the agreed disclosure date.
+
 Report through the affected repository's **Security** tab, using **Report a
 vulnerability** (GitHub private vulnerability reporting). The report stays
 private between you and the maintainers.
@@ -38,9 +41,9 @@ Older releases do not receive fixes. Upgrade to the supported release to get one
    private fork, so it is not public before release.
 3. **Coordinated release.** We agree a disclosure date with the reporter, then
    publish the fixed release and the advisory together.
-4. **Advisory and CVE.** We publish the GitHub security advisory (GHSA), which
-   feeds `npm audit` and Dependabot alerts for downstream users, and request a CVE
-   through GitHub when the issue warrants one.
+4. **Advisory and CVE.** We publish the GitHub security advisory (GHSA) and request
+   a CVE through GitHub when the issue warrants one. For npm packages, published
+   advisories feed `npm audit` and Dependabot alerts for downstream users.
 
 Drill record: steps 1 and 2 (a draft advisory, its temporary private fork and a
 branch pushed there, then closing the draft unpublished) were rehearsed on
