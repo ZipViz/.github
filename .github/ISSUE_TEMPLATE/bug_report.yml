@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Thanks for the report. Please do not include private keys, invite codes or other secrets.
-        For a security issue, report it privately at https://zipviz.ai/security instead of opening an issue.
+        For a security issue, do not open an issue. Report it privately through this repository's Security tab (Report a vulnerability).
   - type: textarea
     id: what-happened
     attributes:
